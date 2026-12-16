@@ -1,0 +1,32 @@
+VC INFORMATICA - SITE DA EMPRESA (HTML5 + CSS3 + JavaScript simples)
+
+IDENTIDADE VISUAL
+  Cores: verde #004300 (principal), #002200 (escuro), #ffffff, #f0f0f0 e #000000
+  Fonte: Calibri em todo o site (alternativas: Carlito, Segoe UI, Arial)
+  Logo: img/logo.png (verde), img/logo-branco.png (para fundo escuro), img/logo-claro.png, img/favicon.png
+
+ESTRUTURA
+  index.html     Home da empresa (Tecnologia que funciona, da bancada ao codigo)
+  sobre.html     Sobre a VC Informatica (fundador, estrutura, FAQ, canais)
+  jogo.html      Pagina do jogo Nevoa da Fabrica
+  contato.html   Formulario, e-mails, redes sociais e suporte
+  css/estilo.css Folha de estilo unica (variaveis de cor no topo do arquivo)
+  js/script.js   Menu do celular, ano do rodape e validacao do formulario
+  img/           Logos, icones e cenas do jogo (SVG/PNG)
+  nevoa_da_fabrica_godot.zip   Arquivo do jogo (botao "Baixar")
+
+PARA PREENCHER (procure os comentarios <!-- --> e os links "#")
+  1. E-mails em contato.html (hoje @vcinformatica.exemplo)
+  2. Links das redes sociais em contato.html
+  3. Links das marcas Abibas e Perdidao em index.html e sobre.html
+  4. Nomes da equipe e texto da "Etapa 2" em sobre.html
+
+OBSERVACOES
+  - Calibri vem instalada no Windows/Office; em outros sistemas o navegador usa a fonte alternativa.
+  - O formulario e uma demonstracao: valida os campos, mas nao envia dados a nenhum servidor.
+  - O site exclusivo do jogo fica na pasta irma "site_nevoa_da_fabrica": mantenha as duas pastas lado a lado.
+
+DOWNLOAD DO JOGO (.exe)
+  O botao "Baixar para Windows" aponta para nevoa_da_fabrica.exe na raiz do site.
+  Exporte o jogo (veja exportacao_exe/como_exportar_exe.md) e coloque o arquivo aqui com este nome.
+  O arquivo nevoa_da_fabrica_godot.zip (projeto Godot) continua disponivel como codigo-fonte.

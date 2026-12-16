@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato e suporte | VC Informática</title>
+  <meta name="description" content="Fale com a VC Informática: formulário de contato, e-mail, redes sociais e central de suporte do jogo Névoa da Fábrica.">
+  <meta name="theme-color" content="#004300">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="tema-empresa">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="marca" href="index.html">
+      <img src="img/logo-branco.png" alt="" width="44" height="44">
+      <span>VC Informática</span>
+    </a>
+    <button class="menu-botao" type="button" aria-label="Abrir ou fechar o menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <nav id="menu" class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="jogo.html">Jogo</a></li>
+        <li><a href="contato.html" aria-current="page">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="sobre-hero" aria-labelledby="titulo-contato">
+      <div class="container">
+        <p class="etiqueta">Contato e suporte</p>
+        <h1 id="titulo-contato">Fale com a <span class="destaque">VC Informática</span></h1>
+        <p>Tem uma dúvida, sugestão ou encontrou um problema no jogo? Escolha o canal que preferir.</p>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-canais">
+      <div class="container contato-grade">
+        <div>
+          <h2 id="titulo-canais" style="font-size:1.6rem">Canais de atendimento</h2>
+          <ul class="canais">
+            <li><strong>E-mail geral</strong><a href="mailto:contato@vcinformatica.exemplo">contato@vcinformatica.exemplo</a></li>
+            <li><strong>Suporte do jogo</strong><a href="mailto:suporte@vcinformatica.exemplo">suporte@vcinformatica.exemplo</a></li>
+            <li><strong>Horário de funcionamento</strong>Segunda a sexta, das 08h às 22h</li>
+            <li><strong>Endereço</strong><address style="font-style:normal">Av. Antônio Olímpio de Morais, 2930<br>Centro &mdash; Divinópolis/MG</address></li>
+          </ul>
+          <h3 id="redes" style="margin-top:28px">Redes sociais</h3>
+          <!-- Troque os "#" pelos links dos seus perfis. -->
+          <ul class="redes">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <form class="formulario" id="form-contato" novalidate>
+          <h2 style="font-size:1.6rem">Envie uma mensagem</h2>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+            <p class="erro" id="erro-nome" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="erro" id="erro-email" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Escolha uma opção</option>
+              <option value="duvida">Dúvida sobre o jogo</option>
+              <option value="suporte">Suporte técnico</option>
+              <option value="bug">Relatar um bug</option>
+              <option value="sugestao">Sugestão</option>
+              <option value="parceria">Parceria</option>
+            </select>
+            <p class="erro" id="erro-assunto" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+            <p class="erro" id="erro-mensagem" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label class="campo-check" for="aceite"><input type="checkbox" id="aceite" name="aceite"> Concordo em ser contatado(a) sobre esta mensagem.</label>
+            <p class="erro" id="erro-aceite" aria-live="polite"></p>
+          </div>
+          <button class="botao" type="submit">Enviar mensagem</button>
+          <div class="mensagem-sucesso" id="sucesso" hidden>
+            <strong>Mensagem recebida!</strong> Obrigado pelo contato. (Este formulário é uma demonstração: nenhuma mensagem é realmente enviada.)
+          </div>
+          <noscript><p class="erro">Ative o JavaScript para validar o formulário, ou escreva para <a href="mailto:contato@vcinformatica.exemplo">contato@vcinformatica.exemplo</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+    <div class="divisor" aria-hidden="true"></div>
+
+    <section class="secao faixa" id="suporte" aria-labelledby="titulo-suporte">
+      <div class="container" style="max-width:860px">
+        <h2 id="titulo-suporte" class="titulo-secao">Central de suporte</h2>
+        <h3 style="margin:0 0 14px">Sobre a empresa</h3>
+        <details><summary>Vocês realizam atendimento em domicílio ou empresas?</summary><p>Sim, nossa equipe técnica realiza visitas agendadas em toda a cidade de Divinópolis.</p></details>
+        <details><summary>Qual o prazo médio para formatação e limpeza de computadores?</summary><p>Serviços de rotina são entregues em até 24 horas úteis após a aprovação do orçamento.</p></details>
+        <details><summary>Os produtos do catálogo possuem garantia?</summary><p>Sim, todos os componentes novos possuem garantia de fábrica e nota fiscal.</p></details>
+        <details><summary>A VC Informática desenvolve sites para outras empresas?</summary><p>Sim, criamos sites institucionais e catálogos web sob medida, como os portais das marcas Abibas e Perdidão.</p></details>
+        <h3 style="margin:26px 0 14px">Sobre o jogo</h3>
+        <details><summary>O Windows ou o antivírus bloqueou o arquivo</summary><p>Jogos novos e sem assinatura digital costumam ser sinalizados. Na tela azul do Windows, clique em <em>Mais informações</em> e <em>Executar assim mesmo</em>.</p></details>
+        <details><summary>O jogo não abre ou fecha sozinho</summary><p>Confirme que o Windows é de 64 bits e atualize o driver da placa de vídeo. Ao nos escrever, informe a versão do Windows e o modelo da placa de vídeo.</p></details>
+        <details><summary>A tela está muito clara ou muito escura</summary><p>Aperte <kbd>Esc</kbd> e ative o &ldquo;Modo conforto visual&rdquo;. À noite, só os postes de luz iluminam o cenário.</p></details>
+        <details><summary>Perdi um item importante</summary><p>Itens largados ficam no chão por 5 minutos. Volte ao local e pegue de novo.</p></details>
+        <details><summary>Como relatar um bug</summary>
+          <p>Escreva para <a href="mailto:suporte@vcinformatica.exemplo">suporte@vcinformatica.exemplo</a> ou use o formulário acima (assunto &ldquo;Relatar um bug&rdquo;) contando:</p>
+          <ol><li>O que você estava fazendo e em qual região do mapa;</li><li>O que aconteceu e o que deveria acontecer;</li><li>A mensagem de erro que apareceu (se houver) e o sistema operacional.</li></ol>
+        </details>
+        <p class="centro" style="margin-top:28px"><a class="botao botao-sec" href="jogo.html#faq">Ver perguntas do jogo</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rod-marca">
+          <img src="img/logo-branco.png" alt="Logo da VC Informática" width="64" height="64">
+          <h2 id="rod-marca">VC Informática</h2>
+          <p class="slogan">Conectando você ao futuro.</p>
+          <p>Av. Antônio Olímpio de Morais, 2930<br>Centro &mdash; Divinópolis/MG<br>Segunda a sexta, das 08h às 22h</p>
+        </section>
+        <nav aria-label="Navegue pelo site">
+          <h2>Navegue pelo site</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre a empresa</a></li>
+            <li><a href="jogo.html">Névoa da Fábrica</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Suporte e jogo">
+          <h2>Suporte e jogo</h2>
+          <ul>
+            <li><a href="jogo.html#download">Baixar o jogo</a></li>
+            <li><a href="../site_nevoa_da_fabrica/index.html">Site oficial do jogo</a></li>
+            <li><a href="jogo.html#controles">Controles</a></li>
+            <li><a href="jogo.html#faq">Perguntas frequentes</a></li>
+            <li><a href="contato.html#suporte">Central de suporte</a></li>
+            <li><a href="contato.html#redes">Redes sociais</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="rodape-fim">&copy; <span id="ano">2026</span> VC Informática &mdash; Divinópolis/MG. Projeto final do curso técnico. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

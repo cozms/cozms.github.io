@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Névoa da Fábrica | VC Informática</title>
+  <meta name="description" content="Névoa da Fábrica: RPG de ação 2D steampunk rural feito em Godot 4. Explore, lute, faça escolhas e enfrente o Barão Vapor.">
+  <meta name="theme-color" content="#004300">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="tema-empresa">
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="marca" href="index.html">
+      <img src="img/logo-branco.png" alt="" width="44" height="44">
+      <span>VC Informática</span>
+    </a>
+    <button class="menu-botao" type="button" aria-label="Abrir ou fechar o menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <nav id="menu" class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="jogo.html" aria-current="page">Jogo</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="hero-jogo" aria-labelledby="titulo-jogo">
+      <img src="img/jogo-capa.svg" alt="Vila ao entardecer com névoa no chão e a fábrica do Barão Vapor ao fundo" width="1280" height="720">
+      <div class="conteudo">
+        <h1 id="titulo-jogo">Névoa da Fábrica</h1>
+        <p>Explore a vila, sobreviva à névoa e descubra o segredo do Barão Vapor.</p>
+        <div class="botoes" style="justify-content:center">
+          <a class="botao" href="#download">Baixar o jogo</a>
+          <a class="botao botao-sec" href="#visao-geral">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="abas" aria-label="Seções da página do jogo">
+      <ul>
+        <li><a href="#visao-geral">Visão geral</a></li>
+        <li><a href="#mundo">Mundo</a></li>
+        <li><a href="#controles">Controles</a></li>
+        <li><a href="#download">Download</a></li>
+        <li><a href="#novidades">Novidades</a></li>
+        <li><a href="#faq">Perguntas</a></li>
+      </ul>
+    </nav>
+
+    <section class="secao" id="visao-geral" aria-labelledby="titulo-visao">
+      <div class="container">
+        <h2 id="titulo-visao" class="titulo-secao">Descubra o mundo de Névoa da Fábrica</h2>
+        <p class="centro" style="max-width:70ch;margin:0 auto 56px">Você é um herdeiro que largou a vida na fábrica para voltar à fazenda da família. Só que a vila está vazia, os moradores desapareceram e o barulho de máquinas vem do outro lado dos bosques. Cabe a você cultivar, explorar, lutar e decidir quem você quer ser.</p>
+
+        <article class="bloco">
+          <div class="bloco-img"><img src="img/jogo-vila.svg" alt="Vila em pixel art com casas e chaminés" width="640" height="360"></div>
+          <div class="bloco-texto">
+            <h3>Cultive, cozinhe e fabrique</h3>
+            <p>Plante legumes, pesque, corte árvores e cozinhe: a comida regenera vida aos poucos, mas estraga com o tempo. Na oficina você fabrica espadas, arco e flechas.</p>
+            <p>E repare: as casas da vila têm interior, com camas e baús... mas saquear traz consequências.</p>
+          </div>
+        </article>
+
+        <article class="bloco inverso">
+          <div class="bloco-img"><img src="img/jogo-bosque.svg" alt="Floresta de bambus em pixel art com um panda" width="640" height="360"></div>
+          <div class="bloco-texto">
+            <h3>Explore 13 regiões</h3>
+            <p>Bosques, cavernas, ruínas, pântano, praia e um jardim secreto. Placas espalhadas pelo mapa e um minimapa com entradas e saídas ajudam a se orientar.</p>
+            <p>Itens de missão pulsam na tela e setas-guia apontam o caminho quando você se perde.</p>
+          </div>
+        </article>
+
+        <article class="bloco">
+          <div class="bloco-img"><img src="img/jogo-fabrica.svg" alt="Fábrica do Barão Vapor em pixel art" width="640" height="360"></div>
+          <div class="bloco-texto">
+            <h3>Sobreviva à névoa</h3>
+            <p>Lute com <strong>espada</strong>, <strong>chute</strong> ou <strong>arco e flecha</strong>, esquive no momento certo e use poções, inclusive as que transformam você em um animal por alguns segundos.</p>
+            <p>Mais inimigos significam mais recompensas, mas cuidado com os chefes.</p>
+          </div>
+        </article>
+
+        <article class="bloco inverso" id="escolhas">
+          <div class="bloco-img"><img src="img/jogo-capa.svg" alt="Cena do jogo com a vila e a fábrica ao fundo" width="640" height="360"></div>
+          <div class="bloco-texto">
+            <h3>Suas escolhas importam</h3>
+            <p>Um sistema de <strong>honra</strong> acompanha cada decisão. A vila lembra de quem ajuda e de quem ataca. Um <strong>Viajante do Tempo</strong> escondido na floresta envia cartas que mudam conforme o seu caminho.</p>
+            <p>São <strong>três finais</strong>: um bom, um de aliança e um de derrota. Será que você descobre todos?</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-funciona" style="background:rgba(0,0,0,.35)">
+      <div class="container">
+        <h2 id="titulo-funciona" class="titulo-secao">Como o jogo funciona</h2>
+        <div class="passos">
+          <article class="passo"><img src="img/icone-casa.svg" alt="Ícone pixelado de uma casa" width="84" height="84"><h3>Reúna recursos</h3><p>Cuide da fazenda, colete materiais e fabrique o que precisa para a próxima aventura.</p></article>
+          <article class="passo"><img src="img/icone-espada.svg" alt="Ícone pixelado de uma espada" width="84" height="84"><h3>Sobreviva à névoa</h3><p>Enfrente monstros, esquive e use poções. À noite, os postes de luz são o único conforto.</p></article>
+          <article class="passo"><img src="img/icone-moeda.svg" alt="Ícone pixelado de uma moeda" width="84" height="84"><h3>Faça suas escolhas</h3><p>Ajude moradores, liberte prisioneiros e decida o destino da vila.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="mundo" aria-labelledby="titulo-mundo">
+      <div class="container">
+        <h2 id="titulo-mundo" class="titulo-secao">O mundo do jogo</h2>
+        <div class="regioes">
+          <article class="regiao "><h3>Fazenda do Herdeiro</h3><p>Onde tudo começa: casa, canteiros, oficina e cozinha.</p></article>
+          <article class="regiao "><h3>Vila Pedra Fria</h3><p>Praça, lojas, taverna e moradores com missões.</p></article>
+          <article class="regiao "><h3>Bosque Claro</h3><p>Sem monstros: ótimo para começar a explorar.</p></article>
+          <article class="regiao rosa"><h3>Bosque das Cerejeiras</h3><p>Os únicos bosques com árvores rosas.</p></article>
+          <article class="regiao "><h3>Bosque de Pinheiros</h3><p>Os primeiros inimigos de verdade.</p></article>
+          <article class="regiao escura"><h3>Bosque Sombrio</h3><p>Caminho para a fábrica e para as ruínas.</p></article>
+          <article class="regiao fogo"><h3>Fábrica</h3><p>O reino do Barão Vapor.</p></article>
+          <article class="regiao pedra"><h3>Caverna Cristalina</h3><p>Cristais, minérios raros e perigos no escuro.</p></article>
+          <article class="regiao pedra"><h3>Ruínas Ancestrais</h3><p>Um guardião e uma chave de latão.</p></article>
+          <article class="regiao agua"><h3>Pântano</h3><p>Sapos, névoa e uma placa bem-humorada.</p></article>
+          <article class="regiao "><h3>Floresta de Bambus</h3><p>Pandas, lagoa e um viajante escondido.</p></article>
+          <article class="regiao areia"><h3>Praia</h3><p>Cais, pesca e minijogos.</p></article>
+          <article class="regiao rosa"><h3>Jardim Secreto</h3><p>Só abre em um dia especial. Qual será?</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-minijogos" style="background:rgba(0,0,0,.35)">
+      <div class="container">
+        <h2 id="titulo-minijogos" class="titulo-secao">Minijogos</h2>
+        <p class="centro">Depois de derrotar o Barão Vapor, o jogo continua com passatempos para a vila toda.</p>
+        <div class="regioes">
+          <article class="regiao"><h3>Maior dado</h3><p>Aposte o valor que quiser contra o apostador da taverna.</p></article>
+          <article class="regiao"><h3>Jogo da velha</h3><p>Vença o garoto da praça e ouça uma fofoca útil.</p></article>
+          <article class="regiao"><h3>Velha infinita</h3><p>Só três peças ficam no tabuleiro. Dá para vencer o mago?</p></article>
+          <article class="regiao"><h3>Lig-4</h3><p>Use a gravidade e ganhe minérios raros do minerador.</p></article>
+          <article class="regiao"><h3>Ricochete de pedrinha</h3><p>Acerte a zona verde para a pedra quicar no cais.</p></article>
+          <article class="regiao"><h3>Pescaria</h3><p>Com vara e isca, fisgue o peixe na hora certa.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="controles" aria-labelledby="titulo-controles">
+      <div class="container">
+        <h2 id="titulo-controles" class="titulo-secao">Controles</h2>
+        <div class="tabela-rolagem">
+          <table class="tabela">
+            <caption class="aviso" style="text-align:left;padding:8px 12px">Teclado e mouse: use o que for mais confortável.</caption>
+            <thead><tr><th scope="col">Ação</th><th scope="col">Teclado</th><th scope="col">Mouse</th></tr></thead>
+            <tbody>
+            <tr><td>Mover</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> ou setas</td><td>&mdash;</td></tr>
+            <tr><td>Atacar</td><td><kbd>Espaço</kbd></td><td>Clique esquerdo (mira no cursor)</td></tr>
+            <tr><td>Esquivar</td><td><kbd>Shift</kbd></td><td>Clique direito</td></tr>
+            <tr><td>Interagir</td><td><kbd>E</kbd></td><td>Clique no objeto ou pessoa</td></tr>
+            <tr><td>Estilo de combate (espada, chute, arco)</td><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Roda do mouse</td></tr>
+            <tr><td>Poção</td><td><kbd>Q</kbd></td><td>Botão na barra inferior</td></tr>
+            <tr><td>Mochila / Habilidades / Diário</td><td><kbd>I</kbd> <kbd>K</kbd> <kbd>J</kbd></td><td>Botões na barra inferior</td></tr>
+            <tr><td>Cartas / Histórico de diálogos</td><td><kbd>C</kbd> <kbd>L</kbd></td><td>Botões na barra inferior</td></tr>
+            <tr><td>Setas-guia / Minimapa / Painel do topo</td><td><kbd>G</kbd> <kbd>M</kbd> <kbd>H</kbd></td><td>Botões na barra inferior</td></tr>
+            <tr><td>Pausa e salvar</td><td><kbd>Esc</kbd></td><td>&mdash;</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="download" aria-labelledby="titulo-download" style="background:rgba(0,0,0,.35)">
+      <div class="container">
+        <h2 id="titulo-download" class="titulo-secao">Baixe e jogue</h2>
+        <div class="grade-2">
+          <div>
+            <p>O jogo foi feito no <strong>Godot 4</strong> e chega em versão para <strong>Windows (.exe)</strong>: é só baixar, abrir e jogar, sem instalar nada.</p>
+            <ul class="aviso">
+              <li>Windows 10 ou 11 (64 bits)</li>
+              <li>Placa de vídeo com driver atualizado</li>
+              <li>Teclado e mouse</li>
+            </ul>
+            <div class="botoes">
+              <a class="botao" href="nevoa_da_fabrica.exe" download>Baixar para Windows (.exe)</a>
+              <a class="botao botao-sec" href="nevoa_da_fabrica_godot.zip" download>Projeto Godot (código-fonte)</a>
+              <a class="botao botao-sec" href="../site_nevoa_da_fabrica/index.html">Site oficial do jogo</a>
+            </div>
+          </div>
+          <ol class="etapas">
+            <li>Baixe o arquivo do jogo (<code>nevoa_da_fabrica.exe</code>, ou o .zip que o contém) e extraia, se for .zip.</li>
+            <li>Dê dois cliques em <code>nevoa_da_fabrica.exe</code>. Não precisa instalar nada.</li>
+            <li>Se o Windows mostrar &ldquo;O Windows protegeu o computador&rdquo;, clique em <em>Mais informações</em> e <em>Executar assim mesmo</em>.</li>
+            <li>Crie seu herói e jogue. Salve pelo menu de pausa (<kbd>Esc</kbd>).</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="novidades" aria-labelledby="titulo-novidades">
+      <div class="container">
+        <h2 id="titulo-novidades" class="titulo-secao">Novidades da versão 3</h2>
+        <div class="grade">
+          <article class="novidade"><p class="versao">v3</p><h3>Casas com interior</h3><p>Entre nas casas, durma nas camas e... pense bem antes de saquear.</p></article>
+          <article class="novidade"><p class="versao">v3</p><h3>Viajante do Tempo</h3><p>Uma carta perdida no dia 7 leva ao viajante escondido nos bambus.</p></article>
+          <article class="novidade"><p class="versao">v3</p><h3>Novos estilos de luta</h3><p>Chute, arco e flecha, barra de vida nos inimigos e mais recompensas.</p></article>
+          <article class="novidade"><p class="versao">v3</p><h3>Mais conforto</h3><p>Minimapa, itens de missão que brilham, rolagem nos diálogos e armário com pré-visualização.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="faq" aria-labelledby="titulo-faq" style="background:rgba(0,0,0,.35)">
+      <div class="container" style="max-width:860px">
+        <h2 id="titulo-faq" class="titulo-secao">Perguntas frequentes</h2>
+        <details><summary>Preciso instalar alguma coisa para jogar?</summary><p>Não. A versão para Windows é um arquivo .exe: baixe, abra e jogue. Veja o passo a passo na seção Download.</p></details>
+        <details><summary>O jogo tem final?</summary><p>Tem três. Qual deles você vê depende das suas escolhas diante do Barão Vapor. Depois do final bom, é possível continuar explorando.</p></details>
+        <details><summary>Posso salvar meu progresso?</summary><p>Pode. Aperte Esc para abrir a pausa e escolha &ldquo;Salvar jogo&rdquo;. O jogo também salva quando você troca de região.</p></details>
+        <details><summary>Para qual idade o jogo é indicado?</summary><p>Sugestão da equipe: a partir de 10 anos, por causa de violência de fantasia leve. É uma sugestão de um projeto escolar, não uma classificação oficial.</p></details>
+        <details><summary>Encontrei um bug. O que faço?</summary><p>Conte para nós na <a href="contato.html#suporte">central de suporte</a>, informando a versão do jogo e o que você estava fazendo.</p></details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rod-marca">
+          <img src="img/logo-branco.png" alt="Logo da VC Informática" width="64" height="64">
+          <h2 id="rod-marca">VC Informática</h2>
+          <p class="slogan">Conectando você ao futuro.</p>
+          <p>Av. Antônio Olímpio de Morais, 2930<br>Centro &mdash; Divinópolis/MG<br>Segunda a sexta, das 08h às 22h</p>
+        </section>
+        <nav aria-label="Navegue pelo site">
+          <h2>Navegue pelo site</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre a empresa</a></li>
+            <li><a href="jogo.html">Névoa da Fábrica</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Suporte e jogo">
+          <h2>Suporte e jogo</h2>
+          <ul>
+            <li><a href="jogo.html#download">Baixar o jogo</a></li>
+            <li><a href="../site_nevoa_da_fabrica/index.html">Site oficial do jogo</a></li>
+            <li><a href="jogo.html#controles">Controles</a></li>
+            <li><a href="jogo.html#faq">Perguntas frequentes</a></li>
+            <li><a href="contato.html#suporte">Central de suporte</a></li>
+            <li><a href="contato.html#redes">Redes sociais</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="rodape-fim">&copy; <span id="ano">2026</span> VC Informática &mdash; Divinópolis/MG. Projeto final do curso técnico. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
